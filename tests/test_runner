@@ -1,0 +1,10 @@
+// This is a simple test runner for the lsm-kebab-case-engine
+//
+#include <gtest/gtest.h>
+#include "src/lsm_engine.h"
+
+// Example test
+TEST(TestLsmEngine, BasicTest) {
+    lsm::LSMEngine engine;
+    // Add your test cases here
+}
